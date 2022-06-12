@@ -5,7 +5,7 @@
 <summary>1주차</summary>
 <div markdown="1">
 
-16일 (목)
+[16일 (목)](https://www.notion.so/a7699d9f9e204ea3bb75fe27e9bc025d)
 
 17일 (금)
 
