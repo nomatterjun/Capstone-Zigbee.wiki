@@ -3,7 +3,7 @@
 ### 🚀 방학 스프린트
 <details>
 <summary>1주차</summary>
-<div markdown="1">       
+<div markdown="1">
 
 16일 (목)
 
