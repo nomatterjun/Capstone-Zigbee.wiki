@@ -1,5 +1,13 @@
 # [Home](https://github.com/StanSign/Capstone-Zigbee/wiki)
 
+### 🎤 발표
+
+중간 발표
+
+기말 발표
+
+---
+
 ### 🚀 방학 스프린트
 <details>
 <summary>1주차</summary>
@@ -27,3 +35,5 @@
 3주차
 
 4주차
+
+---
