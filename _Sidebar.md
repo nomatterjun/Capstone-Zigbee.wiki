@@ -1,7 +1,20 @@
 # [Home](https://github.com/StanSign/Capstone-Zigbee/wiki)
 
 ### 🚀 방학 스프린트
-1주차
+<details>
+<summary>1주차</summary>
+<div markdown="1">       
+
+16일 (목)
+17일 (금)
+18일 (토)
+19일 (일)
+20일 (월)
+21일 (화)
+22일 (수)
+
+</div>
+</details>
 
 2주차
 
