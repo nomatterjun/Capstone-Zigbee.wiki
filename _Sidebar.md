@@ -1,4 +1,4 @@
-# [🏠 Home](https://github.com/StanSign/Capstone-Zigbee/wiki)
+# [🏠 홈](https://github.com/StanSign/Capstone-Zigbee/wiki)
 
 ### 🎤 발표
 
